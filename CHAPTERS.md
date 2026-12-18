@@ -1,0 +1,18 @@
+# Chapter index
+
+- [Start here](docs/start.md)
+- [1. Learning rules about linked objects](docs/01.md)
+- [2. Turning evidence into a logic program](docs/02.md)
+- [3. Broadening and narrowing hypotheses](docs/03.md)
+- [4. Comparing early empirical learners](docs/04.md)
+- [5. Turning relational learning into table learning](docs/05.md)
+- [6. Testing which relations a learner can recover](docs/06.md)
+- [7. Navigating spaces of candidate clauses](docs/07.md)
+- [8. Learning from incomplete or unreliable evidence](docs/08.md)
+- [9. Extending FOIL for imperfect evidence](docs/09.md)
+- [10. Test relational learning under controlled noise](docs/10.md)
+- [11. Evaluating learned rules in a specialized domain](docs/11.md)
+- [12. Learning when a mesh should be refined](docs/12.md)
+- [13. Learning relations that describe qualitative motion](docs/13.md)
+- [14. Relational patterns across application families](docs/14.md)
+- [Sources and edition](docs/references.md)

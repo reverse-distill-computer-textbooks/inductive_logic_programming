@@ -1,0 +1,66 @@
+[
+  {
+    "title": "Start here",
+    "file": "docs/start.md"
+  },
+  {
+    "title": "1. Learning rules about linked objects",
+    "file": "docs/01.md"
+  },
+  {
+    "title": "2. Turning evidence into a logic program",
+    "file": "docs/02.md"
+  },
+  {
+    "title": "3. Broadening and narrowing hypotheses",
+    "file": "docs/03.md"
+  },
+  {
+    "title": "4. Comparing early empirical learners",
+    "file": "docs/04.md"
+  },
+  {
+    "title": "5. Turning relational learning into table learning",
+    "file": "docs/05.md"
+  },
+  {
+    "title": "6. Testing which relations a learner can recover",
+    "file": "docs/06.md"
+  },
+  {
+    "title": "7. Navigating spaces of candidate clauses",
+    "file": "docs/07.md"
+  },
+  {
+    "title": "8. Learning from incomplete or unreliable evidence",
+    "file": "docs/08.md"
+  },
+  {
+    "title": "9. Extending FOIL for imperfect evidence",
+    "file": "docs/09.md"
+  },
+  {
+    "title": "10. Test relational learning under controlled noise",
+    "file": "docs/10.md"
+  },
+  {
+    "title": "11. Evaluating learned rules in a specialized domain",
+    "file": "docs/11.md"
+  },
+  {
+    "title": "12. Learning when a mesh should be refined",
+    "file": "docs/12.md"
+  },
+  {
+    "title": "13. Learning relations that describe qualitative motion",
+    "file": "docs/13.md"
+  },
+  {
+    "title": "14. Relational patterns across application families",
+    "file": "docs/14.md"
+  },
+  {
+    "title": "Sources and edition",
+    "file": "docs/references.md"
+  }
+]
